@@ -28,8 +28,8 @@
     "require-dev": {
         "blitz-php/coding-standard": "^1.4",
         "blitz-php/framework": "^0.12",
+        "blitz-php/spec": "^1.0",
         "firebase/php-jwt": "^6.4",
-        "kahlan/kahlan": "^6.0",
         "phpseclib/phpseclib": "^3.0",
         "phpstan/phpstan": "^1.11"
     },
@@ -44,10 +44,10 @@
         }
     },
     "scripts": {
-        "test": "vendor/bin/kahlan",
+        "test": "vendor/bin/spec",
         "test:cov": [
             "Composer\\Config::disableProcessTimeout",
-            "vendor/bin/kahlan --coverage=4 --reporter=verbose --clover=clover.xml"
+            "vendor/bin/spec --coverage=4 --reporter=verbose --clover=clover.xml"
         ],
         "cs": [
             "Composer\\Config::disableProcessTimeout",
